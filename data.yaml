@@ -1,0 +1,7 @@
+path: /content/drive/MyDrive/Indoor_fire/dataset
+train: train/images
+val:   val/images
+test:  test/images
+names:
+  0: fire
+  1: smoke

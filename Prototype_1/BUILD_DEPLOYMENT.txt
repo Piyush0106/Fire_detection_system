@@ -1,0 +1,24 @@
+# Build / Deployment
+
+## 1. Create a virtual environment
+python -m venv .venv
+.venv\Scripts\activate
+
+## 2. Install dependencies
+pip install -r requirements.txt
+
+## 3. Run
+python fire_smoke_monitor.py
+
+## 4. Optional Windows EXE
+pip install pyinstaller
+pyinstaller --noconfirm --windowed --name FireSmokeMonitor fire_smoke_monitor.py
+
+The executable will be created under:
+dist\FireSmokeMonitor\
+
+For a real deployment, test your exact Ultralytics/PyTorch version with PyInstaller.
+You can also keep a trained model in:
+models\best.pt
+
+The app will auto-load it if no saved model has been selected.
